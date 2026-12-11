@@ -1,6 +1,6 @@
 <?php
 if (session_status() === PHP_SESSION_NONE) session_start();
-define('BASE_URL', '/JoinFlow/');
+define('BASE_URL', '/HACKATHON-REPO/HACKATHON-REPO/');
 mysqli_report(MYSQLI_REPORT_OFF);
 $conn = mysqli_connect('localhost', 'root', '', 'joinflow_db');
 if (!$conn) die('DB error: ' . mysqli_connect_error());
