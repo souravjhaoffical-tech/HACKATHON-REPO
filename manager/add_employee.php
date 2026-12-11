@@ -1,6 +1,5 @@
 
 <?php
-<<<<<<< HEAD
 require_once '../includes/auth_check.php'; require_role('manager');
 $roles = [];
 $res = mysqli_query($conn, "SELECT * FROM job_roles ORDER BY role_name");
@@ -61,7 +60,6 @@ include '../includes/manager_header.php';
 <?php endif; ?>
 <?php include '../includes/manager_footer.php'; ?>
  
-=======
 require_once '../includes/auth_check.php';
 require_role('manager');
 
@@ -164,4 +162,3 @@ include '../includes/header.php';
 </main>
 
 <?php include '../includes/footer.php'; ?>
->>>>>>> 1373be4044f5b559d63443de94c2ba292ef21de0
